@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Marc Büttner
+# 👋 Hi, I'm Marc
 
 ### Full-Stack Developer • Apple Platform Developer • Founder of MIBUE
 
